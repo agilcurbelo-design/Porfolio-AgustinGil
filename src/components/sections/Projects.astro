@@ -31,6 +31,18 @@ import { promise } from "astro:schema";
 </Section>
 
 <style>
+a:hover {
+    color: #0070f3;
+    text-decoration: underline;
+}
+
+    a {
+       color: black; 
+       text-decoration:none; 
+       font-weight:bold;
+         cursor: pointer;
+  transition: all 0.3s ease;
+    }
     ul {
         display: grid;
         grid-template-columns: repeat (auto-fill, minmax(200px, 1fr));
@@ -48,12 +60,12 @@ import { promise } from "astro:schema";
         display: flex;
         flex-wrap: wrap;
         gap: 8px;
-        font-size: 0.6rem;
+        font-size: 0.8rem;
     }
     footer span {
         border-radius: 6px;
         background: #eee;
-        color: black;
+            color: #555;
         font-size:  0.8rem;
         font-weight: 500
         padding: 0.25rem 0.5rem;

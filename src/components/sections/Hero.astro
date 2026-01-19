@@ -9,8 +9,18 @@ import X from "@/icons/X.astro";
 import WorldMap from "@/icons/WorldMap.astro";
 import LinkedIn from "@/icons/LinkedIn.astro";
 import GitHub from "@/icons/GitHub.astro";
-const { name, label, image, location, profiles, phone, email } = basics;
-const { city, region } = location;
+const {
+    name,
+    label,
+    image,
+    location,
+    profiles,
+    phone,
+    email,
+    usernamegithub,
+    usernamelinkedin,
+} = basics;
+const { city, region, countryCode } = location;
 const SOCIAL_ICONS: Record<string, any> = {
     GitHub,
     LinkedIn,
@@ -26,49 +36,62 @@ const SOCIAL_ICONS: Record<string, any> = {
 
             <span>
                 <WorldMap />
-                {city}, {region}
+                {countryCode}
+                {region}
+                {city}
             </span>
             <footer>
-                {
-                    email && (
-                        <a
-                            href={`mailto:${email}`}
-                            title={`Enviar Email a ${name} al correo ${email}`}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <Mail />
-                        </a>
-                    )
-                }
-                {
-                    phone && (
-                        <a
-                            href={`tel:${phone}`}
-                            title={`Llamar a ${name} al teléfono ${phone}`}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <Phone />
-                        </a>
-                    )
-                }
+                <div class="print">
+                    <p>Email: {email}</p>
 
-                {
-                    profiles.map((profile) => {
-                        const Icon = SOCIAL_ICONS[profile.network];
-                        return (
+                    <p>Phone: {phone}</p>
+
+                    <p>LinkedIn: {usernamelinkedin}</p>
+
+                    <p>GitHub :{usernamegithub}</p>
+                </div>
+                <div class="no-print">
+                    {
+                        email && (
                             <a
-                                href={profile.url}
-                                title={`Visitar ${profile.network} de ${name}`}
+                                href={`mailto:${email}`}
+                                title={`Enviar Email a ${name} al correo ${email}`}
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
-                                <Icon />
+                                <Mail />
                             </a>
-                        );
-                    })
-                }
+                        )
+                    }
+                    {
+                        phone && (
+                            <a
+                                href={`tel:${phone}`}
+                                title={`Llamar a ${name} al teléfono ${phone}`}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                <Phone />
+                            </a>
+                        )
+                    }
+
+                    {
+                        profiles.map((profile) => {
+                            const Icon = SOCIAL_ICONS[profile.network];
+                            return (
+                                <a
+                                    href={profile.url}
+                                    title={`Visitar ${profile.network} de ${name}`}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    <Icon />
+                                </a>
+                            );
+                        })
+                    }
+                </div>
             </footer>
         </div>
         <figure>
@@ -142,5 +165,22 @@ const SOCIAL_ICONS: Record<string, any> = {
     footer a:hover {
         background-color: #333;
         color: #fff;
+    }
+    .print {
+        display: none;
+    }
+    .no-print {
+        display: flex;
+        gap: 8px;
+    }
+    @media print {
+        .print {
+            display: flex;
+            flex-direction: column;
+            display: block;
+        }
+        .no-print {
+            display: none;
+        }
     }
 </style>

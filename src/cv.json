@@ -3,8 +3,10 @@
     "name": "Agustin Gil",
     "label": "Knowledge in web and backend development: HTML5, CSS3, JavaScript, Bootstrap 5, React, Java, C#, .NET, and SQL Server. Self-taught and eager to apply skills in real-world projects.",
     "image": "/me.webp",
-    "email": "agustin.gi.curbelo@gmail.com",
+    "email": "agustin.gil.curbelo@gmail.com",
     "phone": "(+598) 93 549 754",
+    "usernamelinkedin": "Agustin Gil",
+    "usernamegithub": "agilcurbelo-design",
     "url": "https://johndoe.com",
     "summary": "I'm currently studying Programmer Analyst at ORT University, with training in web and backend development. I have knowledge of HTML5, CSS3, JavaScript, Bootstrap 5, React, Java, C#, .NET, and SQL Server. I'm passionate about technology, continuous learning, and building functional, well-designed solutions.",
     "location": {
@@ -26,8 +28,7 @@
         "url": "https://github.com/agilcurbelo-design"
       }
     ]
-  }
-,
+  },
   "education": [
     {
       "institution": "ORT University",
@@ -41,9 +42,6 @@
       ]
     }
   ],
-
-
-
   "skills": [
     {
       "name": "HTML",
@@ -72,7 +70,6 @@
         "Fullstack"
       ]
     },
-
     {
       "name": "Node",
       "level": "Learning",
@@ -128,7 +125,6 @@
         "Ionic"
       ]
     },
-
     {
       "name": "MongoDB",
       "level": "Mid",
@@ -151,7 +147,6 @@
       "fluency": "Middle-Advanced"
     }
   ],
-
   "projects": [
     {
       "name": "Projects made in ORT University",
@@ -162,7 +157,6 @@
       "highlights": [
         "Freelance expirience",
         "Fullstack role",
-        "Lead Technical project",
         "C#"
       ],
       "url": "https://github.com/agilcurbelo-design/ObligatorioP3"
@@ -172,11 +166,10 @@
       "startDate": "2025-10-20",
       "endDate": "2025-10-21",
       "isActive": true,
-      "description": "Gym App is an application designed for small gyms with the purpose of providing a platform where users' routines can be displayed on screen. These routines will dynamically change depending on the time the user visits the gym.",
+      "description": "A minimalist weather application built with JavaScript, leveraging a weather API to deliver real-time climate information. Designed with a clean and intuitive interface, WeatherNow highlights my skills in API integration, frontend development, and creating user-friendly web experiences.",
       "highlights": [
         "Freelance expirience",
         "Fullstack role",
-        "Lead Technical project",
         "JavaScript"
       ],
       "url": "https://github.com/agilcurbelo-design/WeateherNow"
