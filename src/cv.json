@@ -149,17 +149,18 @@
   ],
   "projects": [
     {
-      "name": "Projects made in ORT University",
-      "startDate": "2025-10-20",
-      "endDate": "2025-11-22",
+      "name": "Plus Fit",
+      "startDate": "2025-05-20",
+      "endDate": "2026-07-07",
       "isActive": true,
-      "description": "This project is a management system I developed as a full-stack developer, designed with a focus on clean, logical solutions that align with program requirements. While not fully completed—since certain non-essential features were intentionally left out—it demonstrates my ability to deliver maintainable and scalable code. The system is built primarily in C#, applying solid architectural principles to ensure clarity and robustness. I also designed and implemented a custom MySQL database to handle and structure the project’s data, showcasing my skills in both backend development and database design.",
+      "description": "Gym App is an application designed for small gyms with the purpose of providing a platform where users' routines can be displayed on screen. These routines will dynamically change depending on the time the user visits the gym.",
       "highlights": [
-        "Freelance expirience",
-        "Fullstack role",
-        "C#"
+        "Collaborated on a real-world fullstack project",
+        "Analyzed and understood existing Angular SSR architecture",
+        "Fixed bugs and implemented small features",
+        "Worked under mentorship, improving code comprehension and best practices"
       ],
-      "url": "https://github.com/agilcurbelo-design/ObligatorioP3"
+      "url": "https://plusfit.uy/"
     },
     {
       "name": "WeateherNow - Weather WebApp",
