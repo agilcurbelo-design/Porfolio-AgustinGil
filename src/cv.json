@@ -1,14 +1,14 @@
 {
   "basics": {
     "name": "Agustin Gil",
-    "label": "Knowledge in web and backend development: HTML5, CSS3, JavaScript, Bootstrap 5, React, Java, C#, .NET, and SQL Server. Self-taught and eager to apply skills in real-world projects.",
+    "label": "Programmer Analyst student focused on web and backend development, with a thoughtful approach to technical decisions and infrastructure.",
     "image": "/me.webp",
     "email": "agustin.gil.curbelo@gmail.com",
     "phone": "(+598) 93 549 754",
     "usernamelinkedin": "Agustin Gil",
     "usernamegithub": "agilcurbelo-design",
     "url": "https://johndoe.com",
-    "summary": "I'm currently studying Programmer Analyst at ORT University, with training in web and backend development. I have knowledge of HTML5, CSS3, JavaScript, Bootstrap 5, React, Java, C#, .NET, and SQL Server. I'm passionate about technology, continuous learning, and building functional, well-designed solutions.",
+    "summary": "I'm currently studying Programmer Analyst at ORT University, with training in web and backend development. I have knowledge of HTML5, CSS3, JavaScript, Bootstrap 5, React, Java, C#, .NET, and SQL Server. I approach development with technical judgment, considering each project's needs and how infrastructure choices such as hosting, deployment, and server configuration support reliable, maintainable solutions. I'm passionate about technology, continuous learning, and building functional, well-designed solutions.",
     "location": {
       "address": "",
       "postalCode": "15100",
@@ -45,7 +45,6 @@
   "skills": [
     {
       "name": "HTML",
-      "level": "Advanced",
       "keywords": [
         "Web development",
         "Frontend"
@@ -53,7 +52,6 @@
     },
     {
       "name": "CSS",
-      "level": "Mid",
       "keywords": [
         "Web development",
         "Frontend",
@@ -62,7 +60,6 @@
     },
     {
       "name": "JavaScript",
-      "level": "Mid",
       "keywords": [
         "Web development",
         "Frontend",
@@ -71,8 +68,7 @@
       ]
     },
     {
-      "name": "Node",
-      "level": "Learning",
+      "name": "Node.js",
       "keywords": [
         "Web development",
         "Backend",
@@ -82,7 +78,6 @@
     },
     {
       "name": "MySQL",
-      "level": "Mid",
       "keywords": [
         "Bases de Datos",
         "SQL",
@@ -92,7 +87,6 @@
     },
     {
       "name": "Git",
-      "level": "Mid",
       "keywords": [
         "Version control",
         "Collaboration",
@@ -101,7 +95,6 @@
     },
     {
       "name": "GitHub",
-      "level": "Mid",
       "keywords": [
         "Version control",
         "Collaboration",
@@ -111,7 +104,6 @@
     },
     {
       "name": "Angular",
-      "level": "Learning",
       "keywords": [
         "Web development",
         "Frontend",
@@ -127,7 +119,6 @@
     },
     {
       "name": "MongoDB",
-      "level": "Mid",
       "keywords": [
         "Web development",
         "Backend",
@@ -135,16 +126,97 @@
         "NoSQL",
         "Document Oriented"
       ]
+    },
+    {
+      "name": "React",
+      "keywords": [
+        "Web development",
+        "Frontend",
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "Mongoose",
+      "keywords": [
+        "Web development",
+        "Backend",
+        "MongoDB",
+        "ODM"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "keywords": [
+        "Web development",
+        "JavaScript",
+        "Programming language"
+      ]
+    },
+    {
+      "name": "Groq API",
+      "keywords": [
+        "API",
+        "Artificial Intelligence",
+        "Integration"
+      ]
+    },
+    {
+      "name": "n8n",
+      "keywords": [
+        "Automation",
+        "Workflow",
+        "Integration"
+      ]
+    },
+    {
+      "name": "Claude Code",
+      "keywords": [
+        "AI",
+        "Development tools",
+        "Code assistant"
+      ]
+    },
+    {
+      "name": "Codex",
+      "keywords": [
+        "AI",
+        "Development tools",
+        "Code assistant"
+      ]
+    },
+    {
+      "name": "Vercel",
+      "keywords": [
+        "Deployment",
+        "Cloud platform",
+        "Web development"
+      ]
+    },
+    {
+      "name": "AWS",
+      "keywords": [
+        "Cloud computing",
+        "Cloud services",
+        "Deployment"
+      ]
+    },
+    {
+      "name": "FileZilla Server",
+      "keywords": [
+        "Server administration",
+        "FTP",
+        "File transfer"
+      ]
     }
   ],
   "languages": [
     {
       "language": "Spanish",
-      "fluency": "Native speaker"
+      "fluency": "Native speaker (Uruguayan Spanish)"
     },
     {
       "language": "English",
-      "fluency": "Middle-Advanced"
+      "fluency": "B2+"
     }
   ],
   "projects": [

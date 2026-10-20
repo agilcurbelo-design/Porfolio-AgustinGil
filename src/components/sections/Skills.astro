@@ -4,8 +4,8 @@ import { skills } from "@cv";
 ---
 <Section title="Skills">
     <ul>
-        {skills.map(({name, level}) => (
-            <li>{name} - {level}</li>
+        {skills.map(({name}) => (
+            <li>{name}</li>
         ))} 
     </ul>
 </Section>
@@ -18,10 +18,11 @@ ul {
 }
 li {
   border-radius: 6px;
-  background: #eee;
-  color: black;
+  background: var(--color-surface);
+  color: var(--color-text);
   font-size: .8rem;
   font-weight: 500;
   padding: .2rem .6rem;
+  border: 1px solid var(--color-border);
 }
 </style>
