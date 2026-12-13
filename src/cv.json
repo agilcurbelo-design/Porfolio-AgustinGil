@@ -225,6 +225,20 @@
   ],
   "projects": [
     {
+      "name": "Gym ML Agent",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "isActive": true,
+      "description": "A basic conversational agent for gym questions, in Spanish. A scikit-learn model classifies the intent of each message and the agent picks the right tool: workout routines, BMI, daily water intake or exercise technique.",
+      "highlights": [
+        "Python",
+        "scikit-learn",
+        "Machine Learning",
+        "Intent classification"
+      ],
+      "url": "https://github.com/agilcurbelo-design/agente-gym-ml"
+    },
+    {
       "name": "Plus Fit",
       "startDate": "2025-05-20",
       "endDate": "2026-07-07",
