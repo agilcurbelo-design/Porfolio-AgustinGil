@@ -1,83 +1,119 @@
 ---
 import Section from "@/components/Section.astro";
 import { projects } from "@cv";
-import { promise } from "astro:schema";
 ---
 
 <Section title="Projects">
-    <ul>
+    <ul class="projects">
         {
-            projects.map(({ url, description, highlights, name, isActive, repositories }) => {
-                return (
-                    <li>
-                        <article>
-                            <header>
-                                <a href={url} title="View Project ${name}" > <h3>{name}</h3></a>
-                                <p>{description}</p>
-                                {repositories?.map((repo) => (
-                                    <a class="repo" href={repo.url} target="_blank" rel="noopener noreferrer">{repo.label}</a>
-                                ))}
-                            </header>
-                            <footer>
-                                <ul>
-                                    {highlights.map((highlight) => {
-                                        return <li>{highlight}</li>;
-                                    })}
-                                </ul>
-                            </footer>
-                        </article>
-                    </li>
-                );
-            })
+            projects.map(({ url, description, highlights, name, isActive, repositories }) => (
+                <li>
+                    <article>
+                        <header>
+                            <h3>
+                                <a href={url} target="_blank" rel="noopener noreferrer" title={`See the project ${name}`}>{name}</a>
+                                {isActive && <span class="status" title="Active project" />}
+                            </h3>
+                            <p>{description}</p>
+                        </header>
+                        <footer>
+                            {repositories && (
+                                <div class="repos">
+                                    {repositories.map((repo) => (
+                                        <a href={repo.url} class="repo" target="_blank" rel="noopener noreferrer">{repo.label}</a>
+                                    ))}
+                                </div>
+                            )}
+                            <ul class="highlights">
+                                {highlights.map((highlight) => <li>{highlight}</li>)}
+                            </ul>
+                        </footer>
+                    </article>
+                </li>
+            ))
         }
     </ul>
 </Section>
 
 <style>
-a:hover {
-    color: #0070f3;
-    text-decoration: underline;
-}
-
-    a {
-       color: var(--color-text);
-       text-decoration:none; 
-       font-weight:bold;
-         cursor: pointer;
-  transition: all 0.3s ease;
-    }
-    .repo {
-        display: inline-block;
-        margin-right: 16px;
-        font-size: 0.85rem;
-        text-decoration: underline;
-    }
     ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+    .projects {
         display: grid;
-        grid-template-columns: repeat (auto-fill, minmax(200px, 1fr));
+        grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+        gap: 12px;
+        margin-top: 16px;
     }
     article {
-        border-radius: 8px;
-        border: 1px solid var(--color-border);
-        background: var(--color-surface);
-        gap: 16px;
+        box-sizing: border-box;
         display: flex;
         flex-direction: column;
-        padding: 16px;
+        justify-content: space-between;
+        gap: 16px;
         height: 100%;
+        padding: 18px;
+        border: 1px solid var(--color-border);
+        border-radius: 12px;
+        transition: border-color 0.2s ease;
     }
-    footer {
+    article:hover {
+        border-color: var(--color-muted);
+    }
+    h3 {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin: 0 0 8px;
+        font-size: 1.05rem;
+        line-height: 1.3;
+    }
+    h3 a {
+        color: var(--color-text);
+        text-decoration: none;
+    }
+    a:hover {
+        text-decoration: underline;
+        text-decoration-color: var(--color-accent);
+    }
+    .status {
+        width: 8px;
+        height: 8px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: var(--color-accent);
+    }
+    p {
+        margin: 0;
+        color: var(--color-muted);
+        font-size: 0.85rem;
+        line-height: 1.5;
+    }
+    .repos {
         display: flex;
         flex-wrap: wrap;
-        gap: 8px;
+        gap: 16px;
+        margin-bottom: 12px;
         font-size: 0.8rem;
     }
-    footer span {
+    .repo {
+        color: var(--color-accent);
+        text-decoration: none;
+    }
+    .highlights {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+    .highlights li {
+        padding: 0.2rem 0.55rem;
         border-radius: 6px;
-        background: var(--color-background);
+        background: var(--color-surface);
         color: var(--color-muted);
-        font-size:  0.8rem;
-        font-weight: 500
-        padding: 0.25rem 0.5rem;
+        font-size: 0.72rem;
+        font-weight: 500;
+        line-height: 1.4;
     }
 </style>
