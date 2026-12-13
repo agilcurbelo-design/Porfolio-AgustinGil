@@ -232,7 +232,11 @@
         "Fixed bugs and implemented small features",
         "Worked under mentorship, improving code comprehension and best practices"
       ],
-      "url": "https://plusfit.uy/"
+      "url": "https://plusfit.uy/",
+      "repositories": [
+        { "label": "Frontend code", "url": "https://github.com/plusfit/frontend-project-gym-v2" },
+        { "label": "Backend code", "url": "https://github.com/plusfit/backend-project-gym" }
+      ]
     },
     {
       "name": "WeateherNow - Weather WebApp",
